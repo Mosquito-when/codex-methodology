@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Methodology"
+  short_description: "Echo requirements, search skills, security-check, refine, then code"
+  default_prompt: "Use $codex-methodology to handle my request through the standard workflow."
